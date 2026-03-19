@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["run.py"],
+      "cwd": "/Users/Shared/dell/Macair/mac_Project/claude/pocketmoney/server",
+      "port": 8000
+    },
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/Shared/dell/Macair/mac_Project/claude/pocketmoney/client",
+      "port": 5173
+    }
+  ]
+}
